@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-DIT Software Club (DSC)
+#DIT Software Club (DSC)
 
 Building Software. Sharing Knowledge. Creating Impact.
 
